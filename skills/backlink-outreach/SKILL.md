@@ -1,0 +1,9 @@
+# backlink-outreach
+
+Legitimate guest posts/directories/widgets only; never buy links, PBN, mass accounts or spam; human places, agent finds.
+
+## Guardrails
+- Verify live before claiming done.
+- Backup before writes; one writer on shared files.
+- Never invent numbers, volumes, rankings or reviews.
+- No spam, bought links, mass accounts, or secret exposure.
