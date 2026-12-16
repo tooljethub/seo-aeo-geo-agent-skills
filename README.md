@@ -8,6 +8,8 @@
 
 > **Get found, quoted, cited and chosen.** Free agent skills + WordPress plugin for SEO, AEO, GEO, AIO and SXO — proven on a live 200-calculator site.
 
+Use it as a free website SEO audit and on-page SEO checker workflow, an SEO technical audit checklist, and a keyword difficulty checker companion for SEO content writing and pillar page planning. It also explains GEO vs AEO and AIO vs GEO vs AEO in practical terms, compares the best AI SEO tools approach with owned skills, and works with agentic AI coding tools, agent-skills and Claude Code subagents. Internal interlinking, canonical SEO checks and an AI Overviews checking tool mindset are built into the audit modules.
+
 ![Demo placeholder — plugin dashboard and audit report screenshots coming in assets/](assets/README.md)
 
 ## Quick start
