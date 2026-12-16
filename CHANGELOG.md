@@ -8,3 +8,6 @@ Free-API agent/workers system: free-api-workers, preflight-error-prevention, cre
 
 ## 0.3.0 — 2026-12-16
 Research tricks & tips (SEO/AEO/GEO/article/design/backlinks, paraphrased with credit), article-structure-design + website-structure-design skills, legitimate backlinks playbook, verification tests.
+
+## 0.4.0 — 2026-12-16
+Popularity/discoverability system: README hero/badges/quick start, demo placeholders, release notes, expanded contributing, awesome-list + social launch plan, ethical star/fork policy.

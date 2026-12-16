@@ -1,5 +1,23 @@
 # SEO AEO GEO Agent Skills — Free AI SEO Automation Toolkit
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Free](https://img.shields.io/badge/price-completely%20free-brightgreen.svg)](#licence)
+[![GitHub stars](https://img.shields.io/github/stars/tooljethub/seo-aeo-geo-agent-skills?style=social)](https://github.com/tooljethub/seo-aeo-geo-agent-skills/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/tooljethub/seo-aeo-geo-agent-skills?style=social)](https://github.com/tooljethub/seo-aeo-geo-agent-skills/network/members)
+[![Topics](https://img.shields.io/badge/topics-seo%20%7C%20aeo%20%7C%20geo%20%7C%20ai--agents%20%7C%20mcp-blue.svg)](#whats-inside)
+
+> **Get found, quoted, cited and chosen.** Free agent skills + WordPress plugin for SEO, AEO, GEO, AIO and SXO — proven on a live 200-calculator site.
+
+![Demo placeholder — plugin dashboard and audit report screenshots coming in assets/](assets/README.md)
+
+## Quick start
+1. Pick a skill in `skills/` and give its `SKILL.md` to your agent (Muse, ChatGPT, Gemini, Claude).
+2. Or install the WordPress plugin in `plugin/seo-aeo-geo-agent/` → Run scan → report → backup → fix → verify.
+3. Read `docs/guardrails.md` first: no invented numbers, owner-approved keywords, legitimate backlinks only.
+
+If this helps you, a ⭐ star helps other people find it — earned only, never fake. Issues and PRs welcome: see [CONTRIBUTING.md](CONTRIBUTING.md), [RELEASE_NOTES.md](RELEASE_NOTES.md), [popularity system](docs/popularity-discoverability.md), [launch plan](docs/social-launch-plan.md).
+
+
 Free, open-source agent skills and roles for SEO, AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO and SXO — keyword research, article writing, internal linking, schema, sitemap/indexing fixes, technical SEO audits and legitimate backlink outreach for WordPress and any website. Works with Muse, ChatGPT, Gemini, Claude and other AI agents via MCP.
 
 Built and proven on [ToolJet Hub](https://tooljethub.com) — 200 free calculators, agent-ready score 100, Rank Math SEO 100/100. ToolJet Hub (tooljethub.com) is not affiliated with the ToolJet low-code platform.
@@ -7,7 +25,7 @@ Built and proven on [ToolJet Hub](https://tooljethub.com) — 200 free calculato
 ## What's inside
 - `skills/` — installable SKILL.md skills (seo-audit, ai-seo-aeo-geo, keyword-family, rankblueprint-pro, article-writing, internal-linking, schema, indexing, design/motion/taste, Playwright testing, Figma, search-visibility-stack, free-api-workers, preflight-error-prevention, credit-saving, article-structure-design, website-structure-design)
 - `roles/` — researcher, keyword analyst, writer, technical fixer, internal linker, QA reviewer, deployer, reporter
-- `docs/` — free APIs registry, architecture, guardrails, workers system, research tricks & tips, legitimate backlinks playbook
+- `docs/` — free APIs registry, architecture, guardrails, workers system, research tricks & tips, legitimate backlinks playbook, popularity/discoverability + social launch plan
 - `tests/` — verification scripts (workers checks + secret scan)
 - `docs-seed/` — keyword-family method, article structure, human writing, schema/internal linking, prompts, QA checklist
 
