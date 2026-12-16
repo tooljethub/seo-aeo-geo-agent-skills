@@ -11,3 +11,6 @@ Research tricks & tips (SEO/AEO/GEO/article/design/backlinks, paraphrased with c
 
 ## 0.4.0 — 2026-12-16
 Popularity/discoverability system: README hero/badges/quick start, demo placeholders, release notes, expanded contributing, awesome-list + social launch plan, ethical star/fork policy.
+
+## 0.5.0 — 2026-12-16
+Google Trends CSV connector (safe export route, 0–100 relative, source badge) + MCP server skeleton (stdio, read-only tools) + google-trends/mcp-server skills + connector tests.
