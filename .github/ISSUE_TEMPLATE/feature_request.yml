@@ -1,0 +1,13 @@
+name: Feature request
+description: Suggest a skill, role, connector or improvement
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: Problem it solves}
+    validations: {required: true}
+  - type: textarea
+    id: proposal
+    attributes: {label: Proposed solution, description: Legal/official routes only, no spam or fake engagement}
+    validations: {required: true}

@@ -8,3 +8,5 @@ Add real, dated screenshots here — never mock/fake results:
 - `case-study-tooljethub.png` — agent-ready 100 / Rank Math 100 with date
 
 Rules: light design, no cropped logo/text, no invented numbers, alt text in README for every image.
+
+Status 2026-12-16: `social-preview.png` ready (1280×640, upload in repo Settings → Social preview). Demo/case-study PNGs are labelled placeholders — replace with real dated screenshots per `docs/social-preview-and-demos.md`.
