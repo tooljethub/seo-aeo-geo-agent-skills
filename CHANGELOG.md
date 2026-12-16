@@ -5,3 +5,6 @@ Initial free release: skills, roles, free APIs, architecture, guardrails.
 
 ## 0.2.0 — 2026-12-16
 Free-API agent/workers system: free-api-workers, preflight-error-prevention, credit-saving skills, workers-system doc, api-worker role, verification tests.
+
+## 0.3.0 — 2026-12-16
+Research tricks & tips (SEO/AEO/GEO/article/design/backlinks, paraphrased with credit), article-structure-design + website-structure-design skills, legitimate backlinks playbook, verification tests.
