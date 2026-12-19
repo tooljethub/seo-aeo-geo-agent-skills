@@ -6,7 +6,7 @@
 [![GitHub forks](https://img.shields.io/github/forks/tooljethub/seo-aeo-geo-agent-skills?style=social)](https://github.com/tooljethub/seo-aeo-geo-agent-skills/network/members)
 [![Topics](https://img.shields.io/badge/topics-seo%20%7C%20aeo%20%7C%20geo%20%7C%20ai--agents%20%7C%20mcp-blue.svg)](#whats-inside)
 
-> **Get found, quoted, cited and chosen.** Free agent skills + WordPress plugin for SEO, AEO, GEO, AIO and SXO — proven on a live 200-calculator site.
+> **Get found, quoted, cited and chosen.** Free agent skills + WordPress plugin for SEO, AEO, GEO, AIO and SXO — proven on a live 200+ calculator site.
 
 Use it as a free website SEO audit and on-page SEO checker workflow, an SEO technical audit checklist, and a keyword difficulty checker companion for SEO content writing and pillar page planning. It also explains GEO vs AEO and AIO vs GEO vs AEO in practical terms, compares the best AI SEO tools approach with owned skills, and works with agentic AI coding tools, agent-skills and Claude Code subagents. Internal interlinking, canonical SEO checks and an AI Overviews checking tool mindset are built into the audit modules.
 
@@ -22,12 +22,12 @@ If this helps you, a ⭐ star helps other people find it — earned only, never 
 
 Free, open-source agent skills and roles for SEO, AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO and SXO — keyword research, article writing, internal linking, schema, sitemap/indexing fixes, technical SEO audits and legitimate backlink outreach for WordPress and any website. Works with Muse, ChatGPT, Gemini, Claude and other AI agents via MCP.
 
-Built and proven on [ToolJet Hub](https://tooljethub.com) — 200 free calculators, audited live, scores vary by run — never claimed as permanent. ToolJet Hub (tooljethub.com) is not affiliated with the ToolJet low-code platform.
+Built and proven on [ToolJet Hub](https://tooljethub.com) — 200+ free calculators, audited live, scores vary by run — never claimed as permanent. ToolJet Hub (tooljethub.com) is not affiliated with the ToolJet low-code platform.
 
 ## What's inside
 - `skills/` — installable SKILL.md skills (seo-audit, ai-seo-aeo-geo, keyword-family, rankblueprint-pro, article-writing, internal-linking, schema, indexing, design/motion/taste, Playwright testing, Figma, search-visibility-stack, free-api-workers, preflight-error-prevention, credit-saving, article-structure-design, website-structure-design)
 - `roles/` — researcher, keyword analyst, writer, technical fixer, internal linker, QA reviewer, deployer, reporter
-- `docs/` — free APIs registry, architecture, guardrails, workers system, research tricks & tips, legitimate backlinks playbook, [backlink method: quality over quantity](docs/backlink-method-quality-over-quantity.md), [free backlinks post-video plan](docs/free-backlinks-post-video-plan.md), [technical SEO 8-point audit](docs/technical-seo-8-point-audit.md), [SEO traffic 5-point refresh](docs/seo-traffic-5-point-refresh.md), [GSC high-impression low-click testing](docs/gsc-high-impression-low-click-testing.md), [article roles — strict](docs/article-roles-strict.md), popularity/discoverability + social launch plan
+- `docs/` — free APIs registry, architecture, guardrails, workers system, research tricks & tips, legitimate backlinks playbook, [backlink method: quality over quantity](docs/backlink-method-quality-over-quantity.md), [free backlinks post-video plan](docs/free-backlinks-post-video-plan.md), [technical SEO 8-point audit](docs/technical-seo-8-point-audit.md), [SEO traffic 5-point refresh](docs/seo-traffic-5-point-refresh.md), [GSC high-impression low-click testing](docs/gsc-high-impression-low-click-testing.md), [article roles — strict](docs/article-roles-strict.md), [SEO/AEO/GEO 28 tricks + keywords](docs/seo-aeo-geo-28-tricks-keywords-2026-12-20.md), popularity/discoverability + social launch plan
 - `tests/` — verification scripts (workers checks + secret scan)
 - `docs-seed/` — keyword-family method, article structure, human writing, schema/internal linking, prompts, QA checklist
 
@@ -62,8 +62,8 @@ No lock-in: these are plain Markdown skills, prompts and checklists — any AI t
 3. Give your AI one prompt: *"Read AI-RULES.md and README.md, do only step 1, show proof, then stop and report."*
 4. Check the output yourself before publishing anything.
 
-Keywords people search for: SEO audit, AEO, GEO, AI SEO, agent skills, Claude skills, MCP, keyword research, schema.
+Keywords people search for: SEO audit, technical SEO audit, on-page SEO checker, AEO, answer engine optimization, GEO, generative engine optimization, AI SEO, AI visibility, AI citation tracker, brand mention tracker, prompt tracking, share of voice, answer-first content, question headings, topic clusters, pillar page, internal linking, long-tail keywords, query fan-out, featured snippet, AI Overviews, agent-ready pages, llms.txt, agent skills, Claude skills, MCP, keyword research, keyword difficulty checker, schema markup, FAQ schema, Core Web Vitals, Search Console, legitimate backlinks. Full set: [28 tricks + keywords](docs/seo-aeo-geo-28-tricks-keywords-2026-12-20.md).
 
 If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
 
-Live example: [ToolJet Hub — 200 free calculators](https://tooljethub.com)
+Live example: [ToolJet Hub — 200+ free calculators](https://tooljethub.com)
