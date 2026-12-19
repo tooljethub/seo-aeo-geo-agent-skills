@@ -62,6 +62,8 @@ No lock-in: these are plain Markdown skills, prompts and checklists — any AI t
 3. Give your AI one prompt: *"Read AI-RULES.md and README.md, do only step 1, show proof, then stop and report."*
 4. Check the output yourself before publishing anything.
 
+Team method: [agent + subagent division, no-stop, testing & final report](docs/agent-subagent-division-no-stop-testing-2026-12-20.md) — Coordinator/Technical/On-page/Off-page/AEO/GEO/Console-&-hosting/Testing agents, each with its own subagents; work never stops before completion; point-by-point testing; final complete report.
+
 Keywords people search for: SEO audit, technical SEO audit, on-page SEO checker, AEO, answer engine optimization, GEO, generative engine optimization, AI SEO, AI visibility, AI citation tracker, brand mention tracker, prompt tracking, share of voice, answer-first content, question headings, topic clusters, pillar page, internal linking, long-tail keywords, query fan-out, featured snippet, AI Overviews, agent-ready pages, llms.txt, agent skills, Claude skills, MCP, keyword research, keyword difficulty checker, schema markup, FAQ schema, Core Web Vitals, Search Console, legitimate backlinks. Full set: [28 tricks + keywords](docs/seo-aeo-geo-28-tricks-keywords-2026-12-20.md).
 
 If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
