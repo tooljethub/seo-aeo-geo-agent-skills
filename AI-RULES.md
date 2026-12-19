@@ -129,3 +129,10 @@ Every task ends with a short honest report: what was done, exact counts (done / 
 - Work never stops before completion: on limit/block report immediately where it stopped, keep other parts moving, auto-resume from verified state after reset without being asked; never invent a stop cause. Quality first, small verified steps, keywords natural (stuffing banned).
 - Every run removes errors across Search Console, Hostinger, Bing Webmaster and WordPress, and fully optimises technical + on-page + off-page SEO + AEO + GEO (backup first, one writer, purge, live-verify; destructive changes need evidence + owner approval; ranking is Google's decision, never guaranteed).
 - Professional testing agent (independent of the builders) checks point by point live, desktop + mobile; every gap fixed + re-tested; only then the final complete report: what was missing, what was changed, what was broken, what was fixed, console/hosting/WordPress errors removed with exact counts, and done / live-verified / still-owed kept separate. Owner-caught mistakes enter rules + testing the same day.
+
+## 20. Nonstop work, testing loop & user-language reporting (owner order 2026-12-20)
+- Full method: `docs/nonstop-testing-loop-user-language-2026-12-20.md`. Agent/subagent division stands: every agent splits work into small parts, every part gets its own subagent; professional testing agent is independent of the builders.
+- Work never stops before completion (small parts, quality first); on a limit/block report immediately, keep other parts moving, auto-resume from verified state after reset; never invent a stop cause.
+- Testing loop: after completion, proper point-by-point live testing; anything incomplete -> fix -> test again, repeating check/fix/check until everything is complete, telling the user each time that testing is running again.
+- Final report only when work is complete and testing passes: missing/changed/broken/fixed with exact counts, done vs live-verified vs still-owed separate.
+- Owner communication in the user's own language (Roman Urdu, "aap"); public material English-only.
