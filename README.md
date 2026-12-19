@@ -22,7 +22,7 @@ If this helps you, a ⭐ star helps other people find it — earned only, never 
 
 Free, open-source agent skills and roles for SEO, AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO and SXO — keyword research, article writing, internal linking, schema, sitemap/indexing fixes, technical SEO audits and legitimate backlink outreach for WordPress and any website. Works with Muse, ChatGPT, Gemini, Claude and other AI agents via MCP.
 
-Built and proven on [ToolJet Hub](https://tooljethub.com) — 200 free calculators, agent-ready score 100, Rank Math SEO 100/100. ToolJet Hub (tooljethub.com) is not affiliated with the ToolJet low-code platform.
+Built and proven on [ToolJet Hub](https://tooljethub.com) — 200 free calculators, audited live, scores vary by run — never claimed as permanent. ToolJet Hub (tooljethub.com) is not affiliated with the ToolJet low-code platform.
 
 ## What's inside
 - `skills/` — installable SKILL.md skills (seo-audit, ai-seo-aeo-geo, keyword-family, rankblueprint-pro, article-writing, internal-linking, schema, indexing, design/motion/taste, Playwright testing, Figma, search-visibility-stack, free-api-workers, preflight-error-prevention, credit-saving, article-structure-design, website-structure-design)
@@ -40,3 +40,30 @@ MIT — completely free.
 ## For AI Agents
 
 Read [AI-RULES.md](AI-RULES.md) and [AGENTS.md](AGENTS.md) first — small steps, testing, and final report rules for Muse and every AI.
+
+## Works with Muse, Gemini, Claude & other AI tools
+
+| AI tool | Suitable for | How to use |
+|---|---|---|
+| **Muse (Meta Muse)** | Full workflow: research, small steps, testing, final report | Point Muse to this repo / `AI-RULES.md`, then give one small task |
+| **Google Gemini / Gemini CLI** | Research, drafting, code help, long-context review | Share the repo link or paste `SKILL.md` / `AI-RULES.md` |
+| **Claude / Claude Code** | Agent skills, audits, writing, code changes | Copy a skill folder or reference `SKILL.md` in your prompt |
+| **ChatGPT / Codex** | Planning, code, article and caption drafting | Give the repo URL + the exact file to follow |
+| **Cursor / Windsurf / Muse** | Website & plugin development inside your editor | Open the cloned repo as workspace context |
+| **Perplexity** | Source-backed research before you build | Ask it to summarise the repo, then verify live yourself |
+| **Specialist tools** | WordPress, any website, MCP clients | Use this repo for the plan/checklist, the specialist tool for production |
+
+No lock-in: these are plain Markdown skills, prompts and checklists — any AI that can read files or a URL can follow them. API keys, if a workflow needs one, stay in your own secure storage, never in this repo.
+
+## 60-second quick start
+
+1. Clone or download this repo.
+2. Open `AI-RULES.md` first — small steps, verify live, test, then final report.
+3. Give your AI one prompt: *"Read AI-RULES.md and README.md, do only step 1, show proof, then stop and report."*
+4. Check the output yourself before publishing anything.
+
+Keywords people search for: SEO audit, AEO, GEO, AI SEO, agent skills, Claude skills, MCP, keyword research, schema.
+
+If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
+
+Live example: [ToolJet Hub — 200 free calculators](https://tooljethub.com)
