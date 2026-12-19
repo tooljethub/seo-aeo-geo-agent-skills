@@ -27,7 +27,7 @@ Built and proven on [ToolJet Hub](https://tooljethub.com) — 200 free calculato
 ## What's inside
 - `skills/` — installable SKILL.md skills (seo-audit, ai-seo-aeo-geo, keyword-family, rankblueprint-pro, article-writing, internal-linking, schema, indexing, design/motion/taste, Playwright testing, Figma, search-visibility-stack, free-api-workers, preflight-error-prevention, credit-saving, article-structure-design, website-structure-design)
 - `roles/` — researcher, keyword analyst, writer, technical fixer, internal linker, QA reviewer, deployer, reporter
-- `docs/` — free APIs registry, architecture, guardrails, workers system, research tricks & tips, legitimate backlinks playbook, popularity/discoverability + social launch plan
+- `docs/` — free APIs registry, architecture, guardrails, workers system, research tricks & tips, legitimate backlinks playbook, [backlink method: quality over quantity](docs/backlink-method-quality-over-quantity.md), [free backlinks post-video plan](docs/free-backlinks-post-video-plan.md), [technical SEO 8-point audit](docs/technical-seo-8-point-audit.md), [SEO traffic 5-point refresh](docs/seo-traffic-5-point-refresh.md), [GSC high-impression low-click testing](docs/gsc-high-impression-low-click-testing.md), [article roles — strict](docs/article-roles-strict.md), popularity/discoverability + social launch plan
 - `tests/` — verification scripts (workers checks + secret scan)
 - `docs-seed/` — keyword-family method, article structure, human writing, schema/internal linking, prompts, QA checklist
 
@@ -36,3 +36,7 @@ No invented numbers or ranking guarantees. One keyword = one page. Owner-approve
 
 ## Licence
 MIT — completely free.
+
+## For AI Agents
+
+Read [AI-RULES.md](AI-RULES.md) and [AGENTS.md](AGENTS.md) first — small steps, testing, and final report rules for Muse and every AI.
