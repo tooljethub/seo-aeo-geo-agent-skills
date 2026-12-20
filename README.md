@@ -5,7 +5,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/tooljethub/seo-aeo-geo-agent-skills?style=social)](https://github.com/tooljethub/seo-aeo-geo-agent-skills/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/tooljethub/seo-aeo-geo-agent-skills?style=social)](https://github.com/tooljethub/seo-aeo-geo-agent-skills/network/members)
 [![Topics](https://img.shields.io/badge/topics-seo%20%7C%20aeo%20%7C%20geo%20%7C%20ai--agents%20%7C%20mcp-blue.svg)](#whats-inside)
-[![M8ven Score](https://m8ven.ai/badge/mcp/tooljethub/seo-aeo-geo-agent-skills)](https://m8ven.ai/mcp/tooljethub/seo-aeo-geo-agent-skills?s=readme)
+[![M8ven Score](https://m8ven.ai/badge/mcp/tooljethub-seo-aeo-geo-agent-skills-kua4ff?v=3af566d0993ec7dda79fc70cad1f5054)](https://m8ven.ai/mcp/tooljethub-seo-aeo-geo-agent-skills-kua4ff?s=readme)
 
 > **Get found, quoted, cited and chosen.** Free agent skills + WordPress plugin for SEO, AEO, GEO, AIO and SXO — proven on a live 200+ calculator site.
 
