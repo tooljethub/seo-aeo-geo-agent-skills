@@ -5,12 +5,13 @@
 [![GitHub stars](https://img.shields.io/github/stars/tooljethub/seo-aeo-geo-agent-skills?style=social)](https://github.com/tooljethub/seo-aeo-geo-agent-skills/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/tooljethub/seo-aeo-geo-agent-skills?style=social)](https://github.com/tooljethub/seo-aeo-geo-agent-skills/network/members)
 [![Topics](https://img.shields.io/badge/topics-seo%20%7C%20aeo%20%7C%20geo%20%7C%20ai--agents%20%7C%20mcp-blue.svg)](#whats-inside)
+[![M8ven Score](https://m8ven.ai/badge/mcp/tooljethub/seo-aeo-geo-agent-skills)](https://m8ven.ai/mcp/tooljethub/seo-aeo-geo-agent-skills?s=readme)
 
 > **Get found, quoted, cited and chosen.** Free agent skills + WordPress plugin for SEO, AEO, GEO, AIO and SXO — proven on a live 200+ calculator site.
 
 Use it as a free website SEO audit and on-page SEO checker workflow, an SEO technical audit checklist, and a keyword difficulty checker companion for SEO content writing and pillar page planning. It also explains GEO vs AEO and AIO vs GEO vs AEO in practical terms, compares the best AI SEO tools approach with owned skills, and works with agentic AI coding tools, agent-skills and Claude Code subagents. Internal interlinking, canonical SEO checks and an AI Overviews checking tool mindset are built into the audit modules.
 
-![Demo placeholder — plugin dashboard and audit report screenshots coming in assets/](assets/README.md)
+Demo screenshots: see [assets/](assets/README.md) — real, dated plugin dashboard and audit report screenshots are added there as they are captured.
 
 ## Quick start
 1. Pick a skill in `skills/` and give its `SKILL.md` to your agent (Muse, ChatGPT, Gemini, Claude).
