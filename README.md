@@ -23,7 +23,7 @@ If this helps you, a ⭐ star helps other people find it — earned only, never 
 
 Free, open-source agent skills and roles for SEO, AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), AIO and SXO — keyword research, article writing, internal linking, schema, sitemap/indexing fixes, technical SEO audits and legitimate backlink outreach for WordPress and any website. Works with Muse, ChatGPT, Gemini, Claude and other AI agents via MCP.
 
-Built and proven on [ToolJet Hub](https://tooljethub.com) — 200+ free calculators, audited live, scores vary by run — never claimed as permanent. ToolJet Hub (tooljethub.com) is not affiliated with the ToolJet low-code platform.
+Built and proven on [ToolJet Hub](https://tooljethub.com) — 200+ free calculators, audited live, scores vary by run — never claimed as permanent. ToolJet Hub also runs a free, read-only MCP server for AI agents at https://tooljethub.com/mcp (list/search calculators; ROAS, profit margin, BMI and EMI calculations). ToolJet Hub (tooljethub.com) is not affiliated with the ToolJet low-code platform.
 
 ## What's inside
 - `skills/` — installable SKILL.md skills (seo-audit, ai-seo-aeo-geo, keyword-family, rankblueprint-pro, article-writing, internal-linking, schema, indexing, design/motion/taste, Playwright testing, Figma, search-visibility-stack, free-api-workers, preflight-error-prevention, credit-saving, article-structure-design, website-structure-design)
