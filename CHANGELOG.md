@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-22
+- Added `docs/animation-ui-library-decision-2026-12-22.md` (anime.js vs Motion vs CSS-only, one engine per surface, CLS/reduced-motion guardrails, Kokonut Pro / Bklit Studio licence boundaries, Manus.ai benchmark-only) and linked it from the motion-design and design-taste skills.
+
 ## 0.1.0 — 2026-12-16
 Initial free release: skills, roles, free APIs, architecture, guardrails.
 
