@@ -1,5 +1,19 @@
 # SEO AEO GEO Agent Skills — Free AI SEO Automation Toolkit
 
+> **One line:** Free agent skills that audit and fix SEO, AEO and GEO so AI search engines find, quote and cite your site.
+
+## Quickstart (one command)
+
+```bash
+git clone https://github.com/tooljethub/seo-aeo-geo-agent-skills.git
+```
+
+Then load the skill folder for your agent (Muse, Claude Code, Cursor, Codex, Gemini CLI) as described below.
+
+## Demo
+
+Proven on the live site it was built for: [tooljethub.com](https://tooljethub.com) — 200+ free calculators.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Free](https://img.shields.io/badge/price-completely%20free-brightgreen.svg)](#licence)
 [![GitHub stars](https://img.shields.io/github/stars/tooljethub/seo-aeo-geo-agent-skills?style=social)](https://github.com/tooljethub/seo-aeo-geo-agent-skills/stargazers)
