@@ -1,5 +1,13 @@
 # SEO AEO GEO Agent Skills — Free AI SEO Automation Toolkit
 
+![Demo](assets/demo.svg)
+
+**Try it in 60 seconds:** Pick a skill in skills/ and give SKILL.md to your agent
+
+**Who is this for:** anyone who wants a free, practical tool. **What you get:** ready files, worked examples and clear steps. **What it does NOT do:** it does not guarantee ranking, views or income.
+
+**FAQ:** Free? Yes. Sign-up? No. Licence? See LICENSE in this repo.
+
 > **One line:** Free agent skills that audit and fix SEO, AEO and GEO so AI search engines find, quote and cite your site.
 
 ## Quickstart (one command)

@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-  <rect width="1280" height="720" fill="#0f172a"/>
-  <rect x="64" y="64" width="1152" height="592" rx="24" fill="#ffffff"/>
-  <text x="112" y="170" font-family="Arial, sans-serif" font-size="52" font-weight="bold" fill="#0f172a">SEO AEO GEO Agent Skills</text>
-  <text x="112" y="250" font-family="Arial, sans-serif" font-size="32" fill="#334155">Free SEO, AEO and GEO agent skills for Muse, GPT, Gemini and Claude</text>
-  <text x="112" y="360" font-family="Arial, sans-serif" font-size="30" fill="#2563eb">Run - Report - Backup - Fix - Verify - Rollback</text>
-  <text x="112" y="450" font-family="Arial, sans-serif" font-size="28" fill="#64748b">Demo asset - replace with a real dated screenshot before claiming results.</text>
-  <text x="112" y="580" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#d4a017">ToolJet Hub - tooljethub.com</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540"><rect width="960" height="540" fill="#f8fafc"/><rect x="40" y="40" width="880" height="460" rx="24" fill="#fff" stroke="#2563eb" stroke-width="4"/><text x="480" y="150" text-anchor="middle" font-family="Arial" font-size="44" font-weight="bold" fill="#0f172a">SEO AEO GEO Agent Skills</text><text x="480" y="220" text-anchor="middle" font-family="Arial" font-size="28" fill="#2563eb">Audit checklist, schema, AI visibility</text><circle cx="480" cy="330" r="42" fill="#f59e0b"><animate attributeName="r" values="34;48;34" dur="2s" repeatCount="indefinite"/></circle><text x="480" y="430" text-anchor="middle" font-family="Arial" font-size="24" fill="#334155">Free - No sign-up - ToolJetHub.com</text></svg>
