@@ -1,27 +1,5 @@
 # SEO AEO GEO Agent Skills — Free AI SEO Automation Toolkit
 
-![Demo](assets/demo.svg)
-
-**Try it in 60 seconds:** Pick a skill in skills/ and give SKILL.md to your agent
-
-**Who is this for:** anyone who wants a free, practical tool. **What you get:** ready files, worked examples and clear steps. **What it does NOT do:** it does not guarantee ranking, views or income.
-
-**FAQ:** Free? Yes. Sign-up? No. Licence? See LICENSE in this repo.
-
-> **One line:** Free agent skills that audit and fix SEO, AEO and GEO so AI search engines find, quote and cite your site.
-
-## Quickstart (one command)
-
-```bash
-git clone https://github.com/tooljethub/seo-aeo-geo-agent-skills.git
-```
-
-Then load the skill folder for your agent (Muse, Claude Code, Cursor, Codex, Gemini CLI) as described below.
-
-## Demo
-
-Proven on the live site it was built for: [tooljethub.com](https://tooljethub.com) — 200+ free calculators.
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Free](https://img.shields.io/badge/price-completely%20free-brightgreen.svg)](#licence)
 [![GitHub stars](https://img.shields.io/github/stars/tooljethub/seo-aeo-geo-agent-skills?style=social)](https://github.com/tooljethub/seo-aeo-geo-agent-skills/stargazers)
@@ -50,21 +28,12 @@ Built and proven on [ToolJet Hub](https://tooljethub.com) — 200+ free calculat
 ## What's inside
 - `skills/` — installable SKILL.md skills (seo-audit, ai-seo-aeo-geo, keyword-family, rankblueprint-pro, article-writing, internal-linking, schema, indexing, design/motion/taste, Playwright testing, Figma, search-visibility-stack, free-api-workers, preflight-error-prevention, credit-saving, article-structure-design, website-structure-design)
 - `roles/` — researcher, keyword analyst, writer, technical fixer, internal linker, QA reviewer, deployer, reporter
-- `docs/` — free APIs registry, architecture, guardrails, workers system, research tricks & tips, legitimate backlinks playbook, [backlink method: quality over quantity](docs/backlink-method-quality-over-quantity.md), [free backlinks post-video plan](docs/free-backlinks-post-video-plan.md), [technical SEO 8-point audit](docs/technical-seo-8-point-audit.md), [SEO traffic 5-point refresh](docs/seo-traffic-5-point-refresh.md), [GSC high-impression low-click testing](docs/gsc-high-impression-low-click-testing.md), [article roles — strict](docs/article-roles-strict.md), [SEO/AEO/GEO 28 tricks + keywords](docs/seo-aeo-geo-28-tricks-keywords-2026-12-20.md), popularity/discoverability + social launch plan
+- `docs/` — free APIs registry, architecture, guardrails, workers system, research tricks & tips, legitimate backlinks playbook, [backlink method: quality over quantity](docs/backlink-method-quality-over-quantity.md), [SERP weakness score + low-competition-first](docs/serp-weakness-low-competition-first.md), [free backlinks post-video plan](docs/free-backlinks-post-video-plan.md), [technical SEO 8-point audit](docs/technical-seo-8-point-audit.md), [SEO traffic 5-point refresh](docs/seo-traffic-5-point-refresh.md), [GSC high-impression low-click testing](docs/gsc-high-impression-low-click-testing.md), [article roles — strict](docs/article-roles-strict.md), [SEO/AEO/GEO 28 tricks + keywords](docs/seo-aeo-geo-28-tricks-keywords-2026-12-20.md), popularity/discoverability + social launch plan
 - `tests/` — verification scripts (workers checks + secret scan)
 - `docs-seed/` — keyword-family method, article structure, human writing, schema/internal linking, prompts, QA checklist
 
 ## Guardrails
 No invented numbers or ranking guarantees. One keyword = one page. Owner-approved keyword changes (auto-stuffing banned). Legitimate backlinks only — never buy links. Secrets never in the repo; pre-push secret scan required.
-
-## Agent power routing
-
-Plan before code, run only the role the task needs, verify before shipping:
-see [docs/agent-power-routing.md](docs/agent-power-routing.md) for the phase
-loop (Discuss → Plan → Execute → Verify → Ship), role table, full-power
-option menu, review gate, selective skill rule and honest AI platform
-compatibility (Muse, Claude Code, Antigravity, Gemini CLI, Cursor, Codex,
-GitHub Copilot, Windsurf). Machine-readable summary: [llms.txt](llms.txt).
 
 ## Licence
 MIT — completely free.
